@@ -1,14 +1,14 @@
 {
-  "powerball_jackpot": "$89 MILLION",
+  "powerball_jackpot": "$113 MILLION",
   "mega_jackpot": "$90 MILLION",
   "jackpots": {
-    "powerball": "$89 MILLION",
+    "powerball": "$113 MILLION",
     "mega_millions": "$90 MILLION",
     "lotto_texas": "$5.25 MILLION",
     "california_superlotto": "$7 MILLION"
   },
   "stats": {
-    "last_update": "2026-12-24T01:30:08Z",
+    "last_update": "2026-12-24T10:28:11Z",
     "hot_numbers": [
       12,
       22,
@@ -65,5 +65,5 @@
       }
     ]
   },
-  "jackpots_last_update": "2026-12-24T01:30:08Z"
+  "jackpots_last_update": "2026-12-24T10:28:11Z"
 }
